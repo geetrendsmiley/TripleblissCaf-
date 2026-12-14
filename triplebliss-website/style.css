@@ -1,0 +1,27 @@
+:root{--cream:#FFF7F0;--pink:#E9A6B0;--berry:#713B42;--gold:#D5A45A;--text:#3b2425}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16px/1.7 Poppins,sans-serif;background:var(--cream);color:var(--text)}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--berry);line-height:1.2}
+h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:2rem;margin-bottom:1.2rem}
+header{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:.8rem 5%;background:var(--cream);border-bottom:2px solid var(--pink)}
+.logo{font:700 1.5rem 'Playfair Display',serif;color:var(--berry);text-decoration:none;line-height:1}
+.logo small{display:block;font:.7rem Poppins,sans-serif}
+nav{display:flex;gap:1.1rem;align-items:center}nav a{color:var(--text);text-decoration:none}
+#toggle{display:none;font-size:1.5rem;background:none;border:0;color:var(--berry)}
+.btn,nav .btn{display:inline-block;background:var(--berry);color:#fff;font:600 .95rem Poppins,sans-serif;padding:.7rem 1.3rem;border:0;border-radius:99px;text-decoration:none;cursor:pointer;margin:.3rem 0}
+.btn.alt{background:var(--pink);color:var(--text)}.btn:hover{background:var(--gold);color:var(--text)}
+section{padding:4rem 5%}.band{background:#fbe4e6}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}.hero p{margin:1rem 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.photo{aspect-ratio:1;display:grid;place-items:center;font-size:4rem;border-radius:20px;background:var(--img) center/cover,var(--pink)}
+.photo.has-img{font-size:0}
+.big{border-radius:999px 999px 20px 20px;font-size:7rem}
+.card{background:#fff;padding:1rem;border-radius:24px}
+.plain{padding:0;list-style:none}.plain>*{border-top:3px solid var(--gold);padding-top:.8rem}
+form{display:grid;gap:1rem;max-width:520px}label{display:grid;font-weight:600}
+input,textarea{font:inherit;padding:.7rem;border:1px solid var(--pink);border-radius:10px;background:#fff}
+footer{text-align:center;padding:2rem;background:var(--berry);color:#fff}
+@media(max-width:860px){
+#toggle{display:block}nav{display:none;width:100%;flex-direction:column;padding-top:1rem}nav.open{display:flex}
+.hero{grid-template-columns:1fr}}
